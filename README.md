@@ -70,6 +70,6 @@ There are no built-in demo accounts. Register one account with the **Job Seeker*
 
 This is a portfolio-ready starter MVP, not a production-audited recruitment system. Before using it with real applicants, add email verification, password reset, rate limiting, audit logging, stronger abuse prevention, privacy/retention controls, and a proper deployment secret manager. Never commit `.env` files or real applicant data.
 
-## Suggested GitHub description
+##  GitHub description
 
 A responsive full-stack job-matching platform with role-based authentication, job listings, applications and employer dashboards, built using React, Express, Node.js and MongoDB.
